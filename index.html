@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; connect-src https://script.google.com https://script.googleusercontent.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Employee Application Form | Spectra Constructions</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="masthead"><div class="wrap"><img src="assets/logo.png" alt="Spectra Constructions logo" width="110" height="90"><div><h1>Spectra Constructions and Infrastructure Pvt Ltd</h1><p>Employee Application Form</p></div></div></header>
+<nav class="steps" aria-label="Form sections"><div class="wrap"><a href="#s-personal">Personal</a><a href="#s-contact">Contact</a><a href="#s-bank">Bank</a><a href="#s-edu">Education</a><a href="#s-exp">Experience</a><a href="#s-docs">Documents</a></div></nav>
+<main class="wrap">
+<noscript><p class="alert">Please enable JavaScript to use this form.</p></noscript>
+<p class="intro">Fields marked <i>*</i> are mandatory. Please type in English. Nothing is saved in this browser, so complete the form in one sitting.</p>
+<form id="appForm" novalidate autocomplete="on">
+<section class="card" id="s-personal"><h2>Personal details</h2><div class="with-photo"><div class="grid"><div class="field wide"><label for="ename">Full name (as per Aadhaar) <i aria-hidden="true">*</i></label><input id="ename" name="ename" type="text" required maxlength="60" autocomplete="name"><span class="err"></span></div>
+<div class="field "><label for="dob">Date of birth <i aria-hidden="true">*</i></label><input id="dob" name="dob" type="date" required ><span class="err"></span></div>
+<div class="field "><label for="age">Age</label><input id="age" name="age" type="text" readonly tabindex="-1"><span class="err"></span></div>
+<div class="field"><label for="bloodGroup">Blood group <i aria-hidden=true>*</i></label><select id="bloodGroup" name="bloodGroup" required><option value="">Select</option><option>A+</option><option>A-</option><option>B+</option><option>B-</option><option>AB+</option><option>AB-</option><option>O+</option><option>O-</option><option>Not known</option></select><span class="err"></span></div>
+<div class="field "><label for="nationality">Nationality <i aria-hidden="true">*</i></label><input id="nationality" name="nationality" type="text" required maxlength="30" value="Indian"><span class="err"></span></div>
+<div class="field "><label for="designation">Designation applied for <i aria-hidden="true">*</i></label><input id="designation" name="designation" type="text" required maxlength="50"><span class="err"></span></div>
+<div class="field "><label for="doj">Date of joining</label><input id="doj" name="doj" type="date" ><small>Leave blank if not yet confirmed</small><span class="err"></span></div>
+</div><div class="field photo"><div class="frame"><img id="photoPreview" alt="Your passport photo preview" hidden><span id="photoPlaceholder">Passport size photo<br>35 × 45 mm</span></div>
+<label for="photo" class="btn ghost">Upload photo <i aria-hidden="true">*</i></label><input id="photo" name="photo" type="file" accept="image/jpeg,image/png" required class="sr"><small>JPG or PNG, max 5 MB. Cropped from the centre.</small><span class="err"></span></div>
+</div></section>
+<section class="card" id="s-id"><h2>Identity numbers</h2><div class="grid"><div class="field "><label for="aadhaar">Aadhaar number <i aria-hidden="true">*</i></label><input id="aadhaar" name="aadhaar" type="text" required inputmode="numeric" maxlength="14" data-rule="aadhaar" placeholder="1234 5678 9012"><span class="err"></span></div>
+<div class="field "><label for="pan">PAN number <i aria-hidden="true">*</i></label><input id="pan" name="pan" type="text" required maxlength="10" data-rule="pan" data-upper placeholder="ABCDE1234F"><span class="err"></span></div>
+<div class="field "><label for="uan">UAN number</label><input id="uan" name="uan" type="text" inputmode="numeric" maxlength="12" data-rule="uan"><small>12 digits, if you have one</small><span class="err"></span></div>
+</div></section>
+<section class="card" id="s-contact"><h2>Contact details</h2><div class="grid"><div class="field "><label for="email">Email ID <i aria-hidden="true">*</i></label><input id="email" name="email" type="email" required maxlength="80" autocomplete="email"><span class="err"></span></div>
+<div class="field "><label for="mobile">Mobile number <i aria-hidden="true">*</i></label><input id="mobile" name="mobile" type="tel" required maxlength="10" inputmode="numeric" data-rule="mobile"><span class="err"></span></div>
+<div class="field "><label for="emergency">Emergency contact number <i aria-hidden="true">*</i></label><input id="emergency" name="emergency" type="tel" required maxlength="10" inputmode="numeric" data-rule="mobile"><span class="err"></span></div>
+<div class="field wide"><label for="address">Permanent address <i aria-hidden="true">*</i></label><textarea id="address" name="address" rows="3" maxlength="250" required></textarea><span class="err"></span></div></div></section>
+<section class="card" id="s-bank"><h2>Bank details</h2><div class="grid"><div class="field "><label for="bankHolder">Account holder name <i aria-hidden="true">*</i></label><input id="bankHolder" name="bankHolder" type="text" required maxlength="60"><span class="err"></span></div>
+<div class="field "><label for="bankAccount">Account number <i aria-hidden="true">*</i></label><input id="bankAccount" name="bankAccount" type="text" required inputmode="numeric" maxlength="18" data-rule="account" autocomplete="off"><span class="err"></span></div>
+<div class="field "><label for="bankAccount2">Re-enter account number <i aria-hidden="true">*</i></label><input id="bankAccount2" name="bankAccount2" type="text" required inputmode="numeric" maxlength="18" data-rule="account" autocomplete="off"><span class="err"></span></div>
+<div class="field "><label for="bankName">Bank name <i aria-hidden="true">*</i></label><input id="bankName" name="bankName" type="text" required maxlength="60"><span class="err"></span></div>
+<div class="field "><label for="ifsc">IFSC code <i aria-hidden="true">*</i></label><input id="ifsc" name="ifsc" type="text" required maxlength="11" data-rule="ifsc" data-upper placeholder="SBIN0001234"><span class="err"></span></div>
+</div></section>
+<section class="card" id="s-edu"><h2>Education</h2><fieldset class="row" data-group="edu"><legend>Qualification 1</legend><div class="grid four"><div class="field "><label for="edu1_qualification">Qualification <i aria-hidden="true">*</i></label><input id="edu1_qualification" name="edu1_qualification" type="text" required maxlength="40"><span class="err"></span></div>
+<div class="field "><label for="edu1_year">Year of passing <i aria-hidden="true">*</i></label><input id="edu1_year" name="edu1_year" type="text" required maxlength="4" inputmode="numeric" data-rule="year"><span class="err"></span></div>
+<div class="field "><label for="edu1_division">Division / % <i aria-hidden="true">*</i></label><input id="edu1_division" name="edu1_division" type="text" required maxlength="20"><span class="err"></span></div>
+<div class="field "><label for="edu1_institute">Institute / University <i aria-hidden="true">*</i></label><input id="edu1_institute" name="edu1_institute" type="text" required maxlength="60"><span class="err"></span></div>
+</div></fieldset>
+<fieldset class="row extra" data-group="edu" hidden><legend>Qualification 2</legend><div class="grid four"><div class="field "><label for="edu2_qualification">Qualification</label><input id="edu2_qualification" name="edu2_qualification" type="text" maxlength="40"><span class="err"></span></div>
+<div class="field "><label for="edu2_year">Year of passing</label><input id="edu2_year" name="edu2_year" type="text" maxlength="4" inputmode="numeric" data-rule="year"><span class="err"></span></div>
+<div class="field "><label for="edu2_division">Division / %</label><input id="edu2_division" name="edu2_division" type="text" maxlength="20"><span class="err"></span></div>
+<div class="field "><label for="edu2_institute">Institute / University</label><input id="edu2_institute" name="edu2_institute" type="text" maxlength="60"><span class="err"></span></div>
+</div></fieldset>
+<fieldset class="row extra" data-group="edu" hidden><legend>Qualification 3</legend><div class="grid four"><div class="field "><label for="edu3_qualification">Qualification</label><input id="edu3_qualification" name="edu3_qualification" type="text" maxlength="40"><span class="err"></span></div>
+<div class="field "><label for="edu3_year">Year of passing</label><input id="edu3_year" name="edu3_year" type="text" maxlength="4" inputmode="numeric" data-rule="year"><span class="err"></span></div>
+<div class="field "><label for="edu3_division">Division / %</label><input id="edu3_division" name="edu3_division" type="text" maxlength="20"><span class="err"></span></div>
+<div class="field "><label for="edu3_institute">Institute / University</label><input id="edu3_institute" name="edu3_institute" type="text" maxlength="60"><span class="err"></span></div>
+</div></fieldset>
+<fieldset class="row extra" data-group="edu" hidden><legend>Qualification 4</legend><div class="grid four"><div class="field "><label for="edu4_qualification">Qualification</label><input id="edu4_qualification" name="edu4_qualification" type="text" maxlength="40"><span class="err"></span></div>
+<div class="field "><label for="edu4_year">Year of passing</label><input id="edu4_year" name="edu4_year" type="text" maxlength="4" inputmode="numeric" data-rule="year"><span class="err"></span></div>
+<div class="field "><label for="edu4_division">Division / %</label><input id="edu4_division" name="edu4_division" type="text" maxlength="20"><span class="err"></span></div>
+<div class="field "><label for="edu4_institute">Institute / University</label><input id="edu4_institute" name="edu4_institute" type="text" maxlength="60"><span class="err"></span></div>
+</div></fieldset>
+<button type="button" class="btn ghost add" data-add="edu">+ Add another</button>
+</section>
+<section class="card" id="s-family"><h2>Family details</h2><div class="grid"><div class="field "><label for="father">Father's name <i aria-hidden="true">*</i></label><input id="father" name="father" type="text" required maxlength="60"><span class="err"></span></div>
+<div class="field "><label for="fatherOcc">Father's occupation <i aria-hidden="true">*</i></label><input id="fatherOcc" name="fatherOcc" type="text" required maxlength="40"><span class="err"></span></div>
+<div class="field "><label for="mother">Mother's name <i aria-hidden="true">*</i></label><input id="mother" name="mother" type="text" required maxlength="60"><span class="err"></span></div>
+<div class="field "><label for="motherOcc">Mother's occupation <i aria-hidden="true">*</i></label><input id="motherOcc" name="motherOcc" type="text" required maxlength="40"><span class="err"></span></div>
+<div class="field "><label for="spouse">Spouse's name</label><input id="spouse" name="spouse" type="text" maxlength="60"><span class="err"></span></div>
+<div class="field "><label for="spouseOcc">Spouse's occupation</label><input id="spouseOcc" name="spouseOcc" type="text" maxlength="40"><span class="err"></span></div>
+<div class="field "><label for="child1">Child 1</label><input id="child1" name="child1" type="text" maxlength="60"><span class="err"></span></div>
+<div class="field "><label for="child2">Child 2</label><input id="child2" name="child2" type="text" maxlength="60"><span class="err"></span></div>
+</div></section>
+<section class="card" id="s-exp"><h2>Work experience</h2><label class="check"><input type="checkbox" id="fresher" name="fresher"> I am a fresher (no work experience)</label><div id="expBlock"><fieldset class="row" data-group="job"><legend>Employer 1</legend><div class="grid four"><div class="field "><label for="job1_org">Name of organisation <i aria-hidden="true">*</i></label><input id="job1_org" name="job1_org" type="text" required maxlength="60"><span class="err"></span></div>
+<div class="field "><label for="job1_designation">Designation <i aria-hidden="true">*</i></label><input id="job1_designation" name="job1_designation" type="text" required maxlength="40"><span class="err"></span></div>
+<div class="field "><label for="job1_period">From – To <i aria-hidden="true">*</i></label><input id="job1_period" name="job1_period" type="text" required maxlength="30" placeholder="Jun 2021 - Mar 2024"><span class="err"></span></div>
+<div class="field "><label for="job1_ctc">Annual CTC (Rs.) <i aria-hidden="true">*</i></label><input id="job1_ctc" name="job1_ctc" type="text" required maxlength="20"><span class="err"></span></div>
+</div></fieldset>
+<fieldset class="row extra" data-group="job" hidden><legend>Employer 2</legend><div class="grid four"><div class="field "><label for="job2_org">Name of organisation</label><input id="job2_org" name="job2_org" type="text" maxlength="60"><span class="err"></span></div>
+<div class="field "><label for="job2_designation">Designation</label><input id="job2_designation" name="job2_designation" type="text" maxlength="40"><span class="err"></span></div>
+<div class="field "><label for="job2_period">From – To</label><input id="job2_period" name="job2_period" type="text" maxlength="30" placeholder="Jun 2021 - Mar 2024"><span class="err"></span></div>
+<div class="field "><label for="job2_ctc">Annual CTC (Rs.)</label><input id="job2_ctc" name="job2_ctc" type="text" maxlength="20"><span class="err"></span></div>
+</div></fieldset>
+<fieldset class="row extra" data-group="job" hidden><legend>Employer 3</legend><div class="grid four"><div class="field "><label for="job3_org">Name of organisation</label><input id="job3_org" name="job3_org" type="text" maxlength="60"><span class="err"></span></div>
+<div class="field "><label for="job3_designation">Designation</label><input id="job3_designation" name="job3_designation" type="text" maxlength="40"><span class="err"></span></div>
+<div class="field "><label for="job3_period">From – To</label><input id="job3_period" name="job3_period" type="text" maxlength="30" placeholder="Jun 2021 - Mar 2024"><span class="err"></span></div>
+<div class="field "><label for="job3_ctc">Annual CTC (Rs.)</label><input id="job3_ctc" name="job3_ctc" type="text" maxlength="20"><span class="err"></span></div>
+</div></fieldset>
+<fieldset class="row extra" data-group="job" hidden><legend>Employer 4</legend><div class="grid four"><div class="field "><label for="job4_org">Name of organisation</label><input id="job4_org" name="job4_org" type="text" maxlength="60"><span class="err"></span></div>
+<div class="field "><label for="job4_designation">Designation</label><input id="job4_designation" name="job4_designation" type="text" maxlength="40"><span class="err"></span></div>
+<div class="field "><label for="job4_period">From – To</label><input id="job4_period" name="job4_period" type="text" maxlength="30" placeholder="Jun 2021 - Mar 2024"><span class="err"></span></div>
+<div class="field "><label for="job4_ctc">Annual CTC (Rs.)</label><input id="job4_ctc" name="job4_ctc" type="text" maxlength="20"><span class="err"></span></div>
+</div></fieldset>
+<button type="button" class="btn ghost add" data-add="job">+ Add another</button>
+<div class="grid"><div class="field "><label for="totalExp">Total years of work experience <i aria-hidden="true">*</i></label><input id="totalExp" name="totalExp" type="number" required min="0" max="60" step="0.1"><span class="err"></span></div>
+</div></div></section>
+<section class="card" id="s-ref"><h2>References</h2><div class="grid"><div class="field "><label for="ref1Name">Reference 1: name <i aria-hidden="true">*</i></label><input id="ref1Name" name="ref1Name" type="text" required maxlength="60"><span class="err"></span></div>
+<div class="field "><label for="ref1Phone">Reference 1: contact number <i aria-hidden="true">*</i></label><input id="ref1Phone" name="ref1Phone" type="tel" required maxlength="10" data-rule="mobile"><span class="err"></span></div>
+<span></span><div class="field "><label for="ref2Name">Reference 2: name</label><input id="ref2Name" name="ref2Name" type="text" maxlength="60"><span class="err"></span></div>
+<div class="field "><label for="ref2Phone">Reference 2: contact number</label><input id="ref2Phone" name="ref2Phone" type="tel" maxlength="10" data-rule="mobile"><span class="err"></span></div>
+</div></section>
+<section class="card" id="s-docs"><h2>Documents</h2><p class="note">Make sure each scan is clear and readable.</p><div class="grid two"><div class="field upload"><label for="docAadhaar">Aadhaar Card <i aria-hidden="true">*</i></label><input id="docAadhaar" name="docAadhaar" type="file" accept=".pdf,.jpg,.jpeg,.png" required><small>PDF, JPG or PNG, max 4 MB</small><span class="chosen"></span><span class="err"></span></div>
+<div class="field upload"><label for="docPan">PAN Card <i aria-hidden="true">*</i></label><input id="docPan" name="docPan" type="file" accept=".pdf,.jpg,.jpeg,.png" required><small>PDF, JPG or PNG, max 4 MB</small><span class="chosen"></span><span class="err"></span></div>
+<div class="field upload"><label for="docPassbook">Bank Passbook (first page) <i aria-hidden="true">*</i></label><input id="docPassbook" name="docPassbook" type="file" accept=".pdf,.jpg,.jpeg,.png" required><small>PDF, JPG or PNG, max 4 MB</small><span class="chosen"></span><span class="err"></span></div>
+<div class="field upload"><label for="docResume">Resume <i aria-hidden="true">*</i></label><input id="docResume" name="docResume" type="file" accept=".pdf,.doc,.docx" required><small>PDF or Word, max 4 MB</small><span class="chosen"></span><span class="err"></span></div>
+</div></section>
+<section class="card" id="s-decl"><h2>Declaration</h2><label class="check"><input type="checkbox" name="consent" id="consent" required> I declare that the details above are true, and I consent to Spectra Constructions and Infrastructure Pvt Ltd receiving them and my documents by email for recruitment and employment purposes. <i aria-hidden="true">*</i></label><div class="grid"><div class="field "><label for="place">Place <i aria-hidden="true">*</i></label><input id="place" name="place" type="text" required maxlength="40"><span class="err"></span></div>
+</div><div class="hp" aria-hidden="true"><label>Leave empty<input name="website" tabindex="-1" autocomplete="off"></label></div></section>
+
+<div class="actions">
+<button type="button" class="btn ghost" id="previewBtn">Download PDF</button>
+<button type="button" class="btn ghost" id="printBtn">Print</button>
+<button type="submit" class="btn primary" id="submitBtn">Submit application</button>
+</div>
+<p id="status" class="status" role="status" aria-live="polite"></p>
+</form>
+<section id="done" class="card done" hidden><h2>Application submitted</h2><p>Your form and documents have been emailed to HR.</p><p>Reference number: <strong id="refNo"></strong></p><div class="actions"><button type="button" class="btn primary" id="doneDownload">Download my copy</button><button type="button" class="btn ghost" id="donePrint">Print</button><button type="button" class="btn ghost" id="newBtn">Start a new form</button></div></section>
+</main>
+<footer class="wrap">© Spectra Constructions and Infrastructure Pvt Ltd</footer>
+<script src="vendor/jspdf.umd.min.js"></script>
+<script src="vendor/jspdf.plugin.autotable.min.js"></script>
+<script src="config.js"></script>
+<script src="pdf.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
